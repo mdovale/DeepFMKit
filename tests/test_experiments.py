@@ -210,6 +210,7 @@ def _compare_results_dicts(dict1, dict2, rtol=1e-7, atol=1e-9):
             assert item1 == item2, f"Values differ for key '{key}'"
 
 
+@pytest.mark.slow
 def test_experiment_full_integration_with_golden_file():
     """
     A full integration test that runs a complex experiment and compares its
