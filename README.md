@@ -2,6 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/deepfmkit)](https://pypi.org/project/deepfmkit/)
 [![tests](https://github.com/mdovale/DeepFMKit/actions/workflows/tests.yml/badge.svg)](https://github.com/mdovale/DeepFMKit/actions/workflows/tests.yml)
+[![docs](https://github.com/mdovale/DeepFMKit/actions/workflows/docs.yml/badge.svg)](https://mdovale.github.io/DeepFMKit/)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.cpc.2025.109934-blue)](https://doi.org/10.1016/j.cpc.2025.109934)
 
 [Miguel Dovale](https://orcid.org/0000-0002-6300-5226)
@@ -39,6 +40,8 @@ The novelty of DeepFMKit lies in its integrated, object-oriented approach. It co
 ```bash
 pip install deepfmkit
 ```
+
+Documentation: <https://mdovale.github.io/DeepFMKit/>.
 
 For development:
 

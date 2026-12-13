@@ -1,0 +1,39 @@
+site_name: DeepFMKit
+site_description: Simulation and readout for deep frequency modulation interferometry
+site_url: https://mdovale.github.io/DeepFMKit/
+repo_url: https://github.com/mdovale/DeepFMKit
+repo_name: mdovale/DeepFMKit
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - toc.follow
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Reference:
+      - Overview: reference/index.md
+      - DeepFrame: reference/deepframe.md
+      - Physics: reference/physics.md
+      - Fitters: reference/fitters.md
+      - NLS kernel: reference/nls.md
+      - Experiments: reference/experiments.md
+      - Data: reference/data.md
+      - Waveforms: reference/waveforms.md
+      - Noise: reference/noise.md
+      - DSP: reference/dsp.md
+      - Plotting: reference/plotting.md
+      - Helpers: reference/helpers.md
+validation:
+  links:
+    not_found: warn
+    absolute_links: ignore
+    unrecognized_links: warn
+    anchors: warn
