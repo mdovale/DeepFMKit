@@ -1,4 +1,9 @@
 # DeepFMKit: A Toolkit for Deep Frequency Modulation Interferometry
+
+[![PyPI](https://img.shields.io/pypi/v/deepfmkit)](https://pypi.org/project/deepfmkit/)
+[![tests](https://github.com/mdovale/DeepFMKit/actions/workflows/tests.yml/badge.svg)](https://github.com/mdovale/DeepFMKit/actions/workflows/tests.yml)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.cpc.2025.109934-blue)](https://doi.org/10.1016/j.cpc.2025.109934)
+
 [Miguel Dovale](https://orcid.org/0000-0002-6300-5226)
 
 **DeepFMKit** is a high-performance Python framework for the end-to-end simulation, processing, and analysis of data from Deep Frequency Modulation Interferometry (DFMI) experiments. It provides a complete computational laboratory for researchers and engineers to design virtual experiments, study systematic errors, and develop and benchmark novel data analysis techniques.
@@ -31,31 +36,17 @@ The novelty of DeepFMKit lies in its integrated, object-oriented approach. It co
 
 ### Installation
 
-You can either install directly from GitHub or clone the repository locally.  
-
-**Option 1 – Install directly from GitHub (latest version):**  
-```sh
-pip install git+https://github.com/mdovale/DeepFMKit.git
+```bash
+pip install deepfmkit
 ```
 
-**Option 2 – Clone and install manually:**  
-1. **Clone this repository**
-   ```sh
-   git clone https://github.com/mdovale/DeepFMKit.git
-   cd DeepFMKit
-   ```
+For development:
 
-2. **(Recommended) Create and activate a virtual environment**
-   ```sh
-   python -m venv .venv
-   source .venv/bin/activate     # On Windows: .venv\Scripts\activate
-   ```
-
-3. **Install dependencies**
-   ```sh
-   pip install --upgrade pip
-   pip install -r requirements.txt
-   ```
+```bash
+git clone https://github.com/mdovale/DeepFMKit.git
+cd DeepFMKit
+pip install -e '.[dev]'
+```
 
 ---
 
